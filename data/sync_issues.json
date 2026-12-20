@@ -1,7 +1,6 @@
 {
   "alerted": "2026-12-19T09:05",
   "issues": [
-    "warning|Programok|10. sor (Csapat rorate és karácsonyozás): nincs megadva leírás (a program így is megjelenik, de érdemes pótolni).",
     "warning|Programok|11. sor (Betlehemezés): nincs megadva helyszín és leírás (a program így is megjelenik, de érdemes pótolni).",
     "warning|Programok|12. sor (Téli túra): nincs megadva helyszín és leírás (a program így is megjelenik, de érdemes pótolni)."
   ]
