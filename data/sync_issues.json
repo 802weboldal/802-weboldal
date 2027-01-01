@@ -1,6 +1,4 @@
 {
-  "alerted": "2026-12-31T16:27",
-  "issues": [
-    "warning|Programok|12. sor (Téli túra): nincs megadva helyszín és leírás (a program így is megjelenik, de érdemes pótolni)."
-  ]
+  "alerted": null,
+  "issues": []
 }
