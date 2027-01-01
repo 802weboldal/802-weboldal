@@ -80,10 +80,10 @@ def test_several_addresses_in_a_cell_use_the_first(issues):
     assert 'csak az elsőt használom' in issues()[0]['message']
 
 
-def test_missing_place_and_description_is_a_warning_only(issues):
+def test_missing_place_and_description_is_not_reported(issues):
     rows, _ = parse(program(Helyszín='', Leírás=''))
     assert len(rows) == 1
-    assert 'nincs megadva helyszín és leírás' in issues()[0]['message']
+    assert issues() == []
 
 
 def test_times(issues):

@@ -316,14 +316,10 @@ def parse_rows(csv_text):
             record[f'c{number}_email'] = common.first_email(record[f'c{number}_email'],
                                                             f'{label}, {number}. kapcsolattartó')
         # the contact e-mail is required, but only checked for programs that have not ended yet
-        # (an old row is not worth fixing; it stays on the page as before)
+        # (an old row is not worth fixing; it stays on the page as before); a missing place or
+        # description is deliberately not reported
         upcoming = (end or start) >= dt.date.today()
         problem = missing_contact_email(record) if upcoming else ''
-        if upcoming and not problem:
-            missing = [what for what, key in (('helyszín', 'place'), ('leírás', 'description')) if not record[key]]
-            if missing:
-                warn(f'{label}: nincs megadva {" és ".join(missing)} (a program így is megjelenik, de érdemes '
-                     'pótolni).')
         if problem:
             warn(f'{label}: {problem}, ezért a program nem jelenik meg. Pótold a táblázatban.')
             continue
